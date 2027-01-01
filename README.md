@@ -6,7 +6,16 @@ Native Java Android TV overlay project targeting Android 8.0+ (tested target con
 
 The official INM page is `https://www.meteo.tn/fr/heures-prieres`. Its publicly indexed page content exposes the five labels `AL SOBH`, `AL DHOHR`, `AL ASR`, `AL MAGHREB`, and `AL ICHA`. The live page's underlying API, exact HTML form behaviour, and all city option values could not be independently inspected in this build environment. Therefore this project uses a defensive HTML/form parser rather than claiming an undocumented API exists. It only saves a schedule when all five labels have recognizable explicit times. A changed or JavaScript-only page produces an error and preserves the previous cache; it never calculates or invents prayer times.
 
-**Before relying on it for prayer observance:** run the live-source verification steps below on the target X96Q and compare the selected city and all five values against the official page. If the page is populated only after JavaScript/AJAX, the repository will need a WebView-based extraction adapter or a verified official endpoint; the current Jsoup adapter will report a parse failure rather than guess.
+## Screenshots
+
+
+- App settings 
+
+![App Settings](1000541882_metadata-stripped.png)
+
+- Overlay Preview
+
+![Overlay Preview](1000541887_metadata-stripped.png)
 
 ## Features
 
